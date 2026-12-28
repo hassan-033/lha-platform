@@ -3,39 +3,25 @@
 @theme {
   --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
   --font-display: var(--font-heading), ui-serif, Georgia, serif;
-
-  /* Brand colours taken from the Learning Hub logo: royal blue ring, turquoise tree. */
-  --color-brand-50: #eef1fd;
-  --color-brand-100: #dde3fb;
-  --color-brand-200: #bcc8f6;
-  --color-brand-300: #93a4ee;
-  --color-brand-500: #3d4fd0;
-  --color-brand-600: #2b3aae;
-  --color-brand-700: #222e8f;
-  --color-brand-800: #1c2674;
-  --color-brand-900: #18205f;
-  --color-brand-950: #0e1340;
-
-  --color-accent-300: #8fdcec;
-  --color-accent-400: #5ccbe2;
-  --color-accent-500: #2fb4d0;
-  --color-accent-600: #0f7f99;
+  --color-brand-50: #f3f6f9;
+  --color-brand-100: #e6edf3;
+  --color-brand-200: #cbd8e4;
+  --color-brand-300: #a9bdcf;
+  --color-brand-400: #7f9db6;
+  --color-brand-500: #456b8a;
+  --color-brand-600: #2d526f;
+  --color-brand-700: #20415d;
+  --color-brand-800: #17334d;
+  --color-brand-900: #102940;
+  --color-brand-950: #0b1d30;
+  --color-accent-300: #8dd5cc;
+  --color-accent-400: #52b8aa;
+  --color-accent-500: #168c83;
+  --color-accent-600: #11746d;
+  --color-highlight-500: #c69a50;
 }
-
-html {
-  scroll-behavior: smooth;
-}
-
-@layer base {
-  /* Let grid and flex children shrink instead of pushing the page wider than the screen. */
-  * {
-    min-width: 0;
-  }
-}
-
-body {
-  background: #f7f8fd;
-  color: #171a2e;
-  overflow-x: clip;
-  overflow-wrap: break-word;
-}
+html { scroll-behavior: smooth; }
+* { min-width: 0; }
+body { background: #fff; color: #172536; overflow-x: clip; overflow-wrap: break-word; }
+::selection { background: #d8eee9; color: #102940; }
+:focus-visible { outline: 2px solid #168c83; outline-offset: 3px; }
