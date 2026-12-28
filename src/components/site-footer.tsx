@@ -3,32 +3,5 @@ import { SITE } from "@/lib/constants";
 import { Logo } from "./logo";
 
 export function SiteFooter() {
-  return (
-    <footer id="contact" className="bg-brand-950 text-brand-100">
-      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-3">
-        <div className="space-y-3">
-          <Logo light />
-          <p className="text-xs font-semibold uppercase tracking-wider text-accent-300">{SITE.tagline}</p>
-          <p className="max-w-xs text-sm text-brand-200/80">
-            Paid tutorials for Air Force Institute of Technology (AFIT) students, held right on
-            campus.
-          </p>
-        </div>
-        <div className="space-y-2 text-sm">
-          <h3 className="font-semibold text-white">Explore</h3>
-          <Link href="/tutorials" className="block hover:text-white">Tutorials & pricing</Link>
-          <Link href="/#about" className="block hover:text-white">About us</Link>
-          <Link href="/#how-it-works" className="block hover:text-white">How it works</Link>
-        </div>
-        <div className="space-y-2 text-sm">
-          <h3 className="font-semibold text-white">Get in touch</h3>
-          <a href={`mailto:${SITE.email}`} className="block hover:text-white">{SITE.email}</a>
-          <a href={`tel:${SITE.phone.replace(/\s/g, "")}`} className="block hover:text-white">{SITE.phone}</a>
-        </div>
-      </div>
-      <div className="border-t border-white/10 py-5 text-center text-xs text-brand-200/60">
-        © {new Date().getFullYear()} {SITE.name}. All rights reserved.
-      </div>
-    </footer>
-  );
+  return <footer id="contact" className="border-t border-slate-200 bg-white"><div className="mx-auto grid max-w-6xl gap-8 px-5 py-10 sm:px-8 md:grid-cols-[1fr_auto] md:items-end"><div className="space-y-3"><Logo/><p className="max-w-md text-sm leading-6 text-slate-500">{SITE.tagline}</p></div><nav aria-label="Footer navigation" className="flex flex-wrap gap-6 text-sm font-medium text-slate-600"><Link href="/#about">About</Link><Link href="/#how-it-works">How it works</Link><Link href="/register">Student registration</Link><Link href="/login">Sign in</Link></nav></div><div className="border-t border-slate-100 px-5 py-4 text-center text-xs text-slate-500">© {new Date().getFullYear()} {SITE.name}. All rights reserved.</div></footer>;
 }
